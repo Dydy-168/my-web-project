@@ -1,0 +1,30 @@
+/* Style the entire page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Style the header text */
+h1 {
+    color: #2c3e50;
+}
+
+/* Style the button */
+.cta-btn {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Add a hover effect to the button */
+.cta-btn:hover {
+    background-color: #2980b9;
+}
